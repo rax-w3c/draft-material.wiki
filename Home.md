@@ -1,6 +1,6 @@
 Welcome to the draft-material wiki! Link the pages you create from here.
 
-Known solutions & ideas
+Collection of known solutions & ideas
 =========
 XML to RDF:
 * Paper: http://archive.xmlprague.cz/2016/files/xmlprague-2016-proceedings.pdf#page=133
