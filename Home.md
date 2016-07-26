@@ -70,7 +70,7 @@ What:
 Example:
 
 ### 3.1.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
-Owner: Jean-Pierre Evan
+Owner: Jean-Pierre Evian
 
 What:
 
