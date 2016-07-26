@@ -61,7 +61,7 @@ XML, JSON & Linked Data Challenge:
 
 ## 3.1 Best Practices
 
-### 3.2 a) Conversion from XML to RDF on the Schema Level, without Round Tripping
+### 3.1.1 a) Conversion from XML to RDF on the Schema Level, without Round Tripping
 
 Owner: Timea
 
@@ -69,14 +69,14 @@ What:
 
 Example:
 
-### 3.2 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
+### 3.1.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
 Owner: Jean-Pierre Evan
 
 What:
 
 Example:
 
-### 3.3 Preparing RDF/XML for Conversion with XSLT
+### 3.1.2 Preparing RDF/XML for Conversion with XSLT
 
 Owner: Martynas
 
@@ -84,6 +84,49 @@ What:
 
 Example: 
 
+## 3.2 Existing Tools
+
+### 3.2.1 XML > RDF Conversion Tooling: Krextor
+
+Owner: Christoph
+
+What: 
+
+Example: 
+
+## 3.3 Extensions of the RDF Technology Stack
+
+### 3.3.1 RDF Data Shapes and XML > RDF Conversion
+
+Owner: Jose
+
+What:  
+
+Example: 
+
+### 3.3.2 XSPARQL
+
+Owner: @@@@
+
+What:
+
+Example: 
+
+### 3.3.3 RDF/XML extension for Quads
+
+Owner: Martynas
+
+What: 
+
+Example: 
+
+### 3.3.4 XML that does not let RDF introduce Namespaces
+
+Owner: Liam
+
+What:
+
+Example:
 
 
 Collection of known solutions & ideas
