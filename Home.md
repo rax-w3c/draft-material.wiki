@@ -116,7 +116,7 @@ Example:
 
 Owner: Martynas
 
-What: 
+What: See https://lists.w3.org/Archives/Public/semantic-web/2016Jun/0022.html
 
 Example: 
 
