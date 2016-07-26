@@ -141,7 +141,7 @@ Example:
 
 ### 3.4.2 XSPARQL
 
-Owner: @@@@
+Owner: Axel?
 
 What:
 
