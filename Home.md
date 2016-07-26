@@ -172,8 +172,11 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0018.html
 Example:
 
 
-Collection of known solutions & ideas
+Old Material (Please do not edit): Collection of known solutions & ideas
 =========
+
+If you want to use material from below please integrate it where it fits in the above structure. 
+
 XML to RDF:
 * Paper: http://archive.xmlprague.cz/2016/files/xmlprague-2016-proceedings.pdf#page=133
 * Krextor: https://github.com/EIS-Bonn/krextor Paper: http://ceur-ws.org/Vol-449/ShortPaper2.pdf
