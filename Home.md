@@ -21,7 +21,7 @@ What:
 
 XML, JSON & Linked Data Challenge:
 
-## 2.2 Data in public administration
+## 2.2 Data in Public Administration
 Owner: Gerard
 
 What:
@@ -35,7 +35,7 @@ What:
 
 XML, JSON & Linked Data Challenge:
 
-## 2.4 Mapping of XML book content (z-bible) into RDF
+## 2.4 Mapping of XML Book Content (z-bible) into RDF
 Owner: Bernát
 
 What:
@@ -49,7 +49,7 @@ What:
 
 XML, JSON & Linked Data Challenge:
 
-## 2.6 Enrichment in localization and translation
+## 2.6 Enrichment in Localization and Translation
 Owner: Phil
 
 What:
@@ -69,7 +69,7 @@ What:
 
 Example:
 
-### 3.2 b) Conversion from XML to RDF on the schema level, without Round Tripping
+### 3.2 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
 Owner: Jean-Pierre Evan
 
 What:
