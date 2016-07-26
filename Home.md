@@ -104,6 +104,21 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0012.html
 
 Example: 
 
+### 3.2.3 Roundtripping: Converting XML to RDF and back again
+
+Owner: Felix et al.
+
+What: See http://archive.xmlprague.cz/2016/files/xmlprague-2016-proceedings.pdf#page=133
+
+By Roundtripping we mean that XML is converted to RDF, some processing in RDF is done, and the output is embedded into the original XML again. The forehand mentioned paper describes several approaches to realize roundtripping:
+
+* Embed Linked Data into XML via Structured Markup, e.g. RDFa
+* Anchor Linked Data in XML Attributes
+* Embed Linked Data in Metadata Sections of XML Files
+* Anchor Linked Data via Annotations in XML Content
+
+See the paper for details. The Approaches do not need an extension of the RDF or XML technology stack, but dedicated tooling. A demo implementation is available at http://api-dev.freme-project.eu/doc/freme-showcase/xml-to-rdf.html
+
 ## 3.3 Existing Tools
 
 ### 3.3.1 XML > RDF Conversion Tooling: Krextor
