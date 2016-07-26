@@ -56,6 +56,36 @@ What:
 
 XML, JSON & Linked Data Challenge:
 
+
+# 3. Solutions
+
+## 3.1 Best Practices
+
+### 3.2 a) Conversion from XML to RDF on the Schema Level, without Round Tripping
+
+Owner: Timea
+
+What:
+
+Example:
+
+### 3.2 b) Conversion from XML to RDF on the schema level, without Round Tripping
+Owner: Jean-Pierre Evan
+
+What:
+
+Example:
+
+### 3.3 Preparing RDF/XML for Conversion with XSLT
+
+Owner: Martynas
+
+What: 
+
+Example: 
+
+
+
 Collection of known solutions & ideas
 =========
 XML to RDF:
