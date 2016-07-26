@@ -4,7 +4,7 @@ Welcome to the draft-material wiki! Link the pages you create from here.
 
 ## 1.1 Purpose of the page
 
-This page lists use cases and technologies to implement them for working with XML, RDF and JSON. Currently there is a strong focus on working with XML and RDF, but this may change in the future.
+This page lists use cases and technologies to implement the use cases. All use cases share the task to work with XML, RDF and JSON. Currently there is a strong focus on working with XML and RDF, but this may change in the future.
 
 ## 1.2 Structure of the page
 
