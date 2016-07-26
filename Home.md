@@ -72,7 +72,7 @@ Example:
 ### 3.1.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
 Owner: Jean-Pierre Evian
 
-What:
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0015.html
 
 Example:
 
