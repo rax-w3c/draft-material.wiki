@@ -94,13 +94,13 @@ What:
 
 Example: 
 
-## 3.3 Extensions of the RDF Technology Stack
+## 3.3 Extensions of the RDF and / or XML Technology Stack
 
 ### 3.3.1 RDF Data Shapes and XML > RDF Conversion
 
 Owner: Jose
 
-What:  
+What:  See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0013.html
 
 Example: 
 
@@ -120,11 +120,19 @@ What: See https://lists.w3.org/Archives/Public/semantic-web/2016Jun/0022.html
 
 Example: 
 
-### 3.3.4 XML that does not let RDF introduce Namespaces
+### 3.3.4 Create XML Documents from RDF Data
+
+Owner: Bernát
+
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0023.html
+
+Example: 
+
+### 3.3.5 XML that does not let RDF introduce Namespaces
 
 Owner: Liam
 
-What:
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0018.html
 
 Example:
 
