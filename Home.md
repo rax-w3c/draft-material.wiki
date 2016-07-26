@@ -31,7 +31,7 @@ XML, JSON & Linked Data Challenge:
 ## 2.3 Mapping of XML Dictionary Data into RDF
 Owner: Timea
 
-What:
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0010.html
 
 XML, JSON & Linked Data Challenge:
 
