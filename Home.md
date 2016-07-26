@@ -117,7 +117,7 @@ By Roundtripping we mean that XML is converted to RDF, some processing in RDF is
 * Embed Linked Data in Metadata Sections of XML Files
 * Anchor Linked Data via Annotations in XML Content
 
-See the paper for details. The Approaches do not need an extension of the RDF or XML technology stack, but dedicated tooling. A demo implementation is available at http://api-dev.freme-project.eu/doc/freme-showcase/xml-to-rdf.html
+See the paper for details. The approaches do not need an extension of the RDF or XML technology stack, but tooling. A demo implementation is available at http://api-dev.freme-project.eu/doc/freme-showcase/xml-to-rdf.html
 
 ## 3.3 Existing Tools
 
