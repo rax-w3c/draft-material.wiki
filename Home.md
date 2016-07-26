@@ -16,32 +16,44 @@ The aim of this structure is to detect gaps that may benefit from further standa
 ## 2.1 Data Enrichment in Digital Publishing
 
 Owner: Christian, Quentin, Rob
+
 What:
+
 XML, JSON & Linked Data Challenge:
 
 ## 2.2 Data in public administration
 Owner: Gerard
+
 What:
+
 XML, JSON & Linked Data Challenge:
 
 ## 2.3 Mapping of XML Dictionary Data into RDF
 Owner: Timea
+
 What:
+
 XML, JSON & Linked Data Challenge:
 
 ## 2.4 Mapping of XML book content (z-bible) into RDF
 Owner: Bernát
+
 What:
+
 XML, JSON & Linked Data Challenge:
 
 ## 2.5 Mapping of XML EAD into RDF
 Owner: Gerard
+
 What: 
+
 XML, JSON & Linked Data Challenge:
 
 ## 2.6 Enrichment in localization and translation
 Owner: Phil
+
 What:
+
 XML, JSON & Linked Data Challenge:
 
 Collection of known solutions & ideas
