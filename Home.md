@@ -59,11 +59,25 @@ XML, JSON & Linked Data Challenge:
 
 # 3. Solutions
 
-## 3.1 General Aspects of RDF/XML Interoperability
+## 3.1.1 General Aspects of RDF/XML Interoperability
 
 Owner: Quentin
 
 What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0002.html 
+
+## 3.1.2 Classification of Solutions
+
+Owner: Felix and everybody
+
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0014.html
+
+Solutions can be classified with regards to input and output.
+
+* Going from RDF > XML
+* Going from XML > RDF
+* Doing round tripping
+* Embedding RDF in XML (already feasible with technologies like RDFa or JSON-LD)
+* Embedding XML in RDF
 
 ## 3.2 Best Practices
 
