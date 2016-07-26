@@ -59,9 +59,15 @@ XML, JSON & Linked Data Challenge:
 
 # 3. Solutions
 
-## 3.1 Best Practices
+## 3.1 General Aspects of RDF/XML Interoperability
 
-### 3.1.1 a) Conversion from XML to RDF on the Schema Level, without Round Tripping
+Owner: Quentin
+
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0002.html 
+
+## 3.2 Best Practices
+
+### 3.2.1 a) Conversion from XML to RDF on the Schema Level, without Round Tripping
 
 Owner: Timea
 
@@ -69,14 +75,14 @@ What:
 
 Example:
 
-### 3.1.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
+### 3.2.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
 Owner: Jean-Pierre Evian
 
 What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0015.html
 
 Example:
 
-### 3.1.2 Preparing RDF/XML for Conversion with XSLT
+### 3.2.2 Preparing RDF/XML for Conversion with XSLT
 
 Owner: Martynas
 
@@ -84,9 +90,9 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0012.html
 
 Example: 
 
-## 3.2 Existing Tools
+## 3.3 Existing Tools
 
-### 3.2.1 XML > RDF Conversion Tooling: Krextor
+### 3.3.1 XML > RDF Conversion Tooling: Krextor
 
 Owner: Christoph
 
@@ -94,9 +100,9 @@ What:
 
 Example: 
 
-## 3.3 Extensions of the RDF and / or XML Technology Stack
+## 3.4 Extensions of the RDF and / or XML Technology Stack
 
-### 3.3.1 RDF Data Shapes and XML > RDF Conversion
+### 3.4.1 RDF Data Shapes and XML > RDF Conversion
 
 Owner: Jose
 
@@ -104,7 +110,7 @@ What:  See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0013.html
 
 Example: 
 
-### 3.3.2 XSPARQL
+### 3.4.2 XSPARQL
 
 Owner: @@@@
 
@@ -112,7 +118,7 @@ What:
 
 Example: 
 
-### 3.3.3 RDF/XML extension for Quads
+### 3.4.3 RDF/XML extension for Quads
 
 Owner: Martynas
 
@@ -120,7 +126,7 @@ What: See https://lists.w3.org/Archives/Public/semantic-web/2016Jun/0022.html
 
 Example: 
 
-### 3.3.4 Create XML Documents from RDF Data
+### 3.4.4 Create XML Documents from RDF Data
 
 Owner: Bernát
 
@@ -128,7 +134,7 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0023.html
 
 Example: 
 
-### 3.3.5 XML that does not let RDF introduce Namespaces
+### 3.4.5 XML that does not let RDF introduce Namespaces
 
 Owner: Liam
 
