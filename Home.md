@@ -1,5 +1,49 @@
 Welcome to the draft-material wiki! Link the pages you create from here.
 
+# Introduction
+
+## Purpose of the page
+
+This page lists use cases and technologies to implement them for working with XML, RDF and JSON. Currently there is a strong focus on working with XML and RDF, but this may change in the future.
+
+## Structure of the page
+
+There are two main sub sections: use cases and technology solutions. Both are sub divided further. In the use case section, there are sub types of use cases. In the technology solutions section, there are solutions grouped under certain aspects, like: is a proposed extension of the RDF technology stack or XML technology stack; is a best practice; is a tool; etc.
+The aim of this structure is to detect gaps that may benefit from further standardization, best practice description or tool development. 
+
+# Use Cases
+
+## Data Enrichment in Digital Publishing
+
+Owner: Christian, Quentin, Rob
+What:
+XML, JSON & Linked Data Challenge:
+
+## Data in public administration
+Owner: Gerard
+What:
+XML, JSON & Linked Data Challenge:
+
+## Mapping of XML Dictionary Data into RDF
+Owner: Timea
+What:
+XML, JSON & Linked Data Challenge:
+
+## Mapping of XML book content (z-bible) into RDF
+Owner: Bernát
+What:
+XML, JSON & Linked Data Challenge:
+
+## Mapping of XML EAD into RDF
+Owner: Gerard
+What: 
+XML, JSON & Linked Data Challenge:
+
+## Enrichment in localization and translation
+Owner: Phil
+What:
+XML, JSON & Linked Data Challenge:
+
 Collection of known solutions & ideas
 =========
 XML to RDF:
