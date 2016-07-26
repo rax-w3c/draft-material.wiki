@@ -45,7 +45,7 @@ XML, JSON & Linked Data Challenge:
 ## 2.5 Mapping of XML EAD into RDF
 Owner: Gerard
 
-What: 
+What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0025.html
 
 XML, JSON & Linked Data Challenge:
 
