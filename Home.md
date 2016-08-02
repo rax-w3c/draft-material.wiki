@@ -96,6 +96,17 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0015.html
 
 Example: Sport metadata and audiovisual content in its semantic context
 
+Sport metadata is delivered in live data streams that evolve with time (e.g. results). Different providers use different data formats such as csv, xml or e.g. pdf. In the case of xml, different schemas are being used.
+
+Semantic allows linking resources and associated metadata to contextual sport data (events, locations, athletes, results, etc.) and also to external linked resources. The first task consists of converting ingested data into RDF. The most convenient is converting data to xml (if not natively xml) and to RDF. 
+
+In sport applications, a sport ontology is being used, which is not a structural conversion from xsd to rdf. An ontology is a model derived from the xml data (and associated schema). xml to rdf is therefore the transformation of xml instances into rdf individuals.
+
+Equally, linked data is being mapped to the ontology.
+
+RDF to XML is not required. Instead, the results of Sparql queries are exported as Java beans or json depending on the application and development platforms.
+   
+
 ### 3.2.2 Preparing RDF/XML for Conversion with XSLT
 
 Owner: Martynas
