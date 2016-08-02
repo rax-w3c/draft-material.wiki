@@ -90,11 +90,11 @@ What:
 Example:
 
 ### 3.2.1 b) Conversion from XML to RDF on the Schema Level, without Round Tripping
-Owner: Jean-Pierre Evian
+Owner: Jean-Pierre Evain
 
 What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0015.html
 
-Example:
+Example: Sport metadata and audiovisual content in its semantic context
 
 ### 3.2.2 Preparing RDF/XML for Conversion with XSLT
 
