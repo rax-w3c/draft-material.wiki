@@ -32,6 +32,7 @@ XML, JSON & Linked Data Challenge:
 Owner: Timea
 
 What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0010.html
+And also: https://ldl4.com/2016/09/26/what-ive-learned-while-triplifying-a-real-dictionary/
 
 XML, JSON & Linked Data Challenge:
 
