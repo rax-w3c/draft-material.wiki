@@ -22,6 +22,7 @@ What:
 XML, JSON & Linked Data Challenge:
 
 ## 2.2 Data in Public Administration
+
 Owner: Gerard
 
 What:
@@ -57,6 +58,13 @@ What:
 
 XML, JSON & Linked Data Challenge:
 
+## 2.7 Data acquisition from job postings via GATE
+
+Owner: Christoph
+
+What: [GATE Embedded](https://gate.ac.uk/family/embedded.html) pipeline annotates raw job posting texts, resulting in XML, from which RDF is to be extracted.
+
+XML, JSON & Linked Data Challenge: The structure of the GATE XML output (empty element nodes used to select ranges of text and link them to structured annotations) is hard to process using declarative XPath-based approaches.
 
 # 3. Solutions
 
