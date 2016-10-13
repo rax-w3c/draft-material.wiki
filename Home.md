@@ -171,7 +171,9 @@ Example:
 
 Owner: Axel?
 
-What:
+What: Round-tripping; XSPARQL combines [XQuery](https://www.w3.org/XML/Query/) and [SPARQL](https://www.w3.org/TR/sparql11-query/).  It is specifically suited for queries over XML or RDF or both at the same time, rather than transforming whole RDF graphs or whole XML documents (which requires more effort than, say, in XSLT, for the absence of implicit recursion).
+
+(The latter sentence reflect's Christoph's view; please feel free to improve)
 
 Example: 
 
@@ -211,9 +213,6 @@ XML to RDF:
 
 RDF to XML:
 * an approach could be to use [SPARQL](https://www.w3.org/TR/sparql11-query/) and XML templates (STTL: https://hal.inria.fr/hal-01150623/document)
-
-Round trip:
-* XSPARQL (http://xsparql.deri.org/, https://www.w3.org/Submission/xsparql-language-specification/) combines [XQuery](https://www.w3.org/XML/Query/) and [SPARQL](https://www.w3.org/TR/sparql11-query/).  It is specifically suited for queries over XML or RDF or both at the same time, rather than transforming whole RDF graphs or whole XML documents.
 
 Other ideas:
 * Maestro edition of TopBraid Composer
