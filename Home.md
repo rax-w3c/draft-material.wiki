@@ -4,7 +4,7 @@ Welcome to the draft-material wiki! Link the pages you create from here.
 
 ## 1.1 Purpose of the page
 
-This page lists use cases and technologies to implement the use cases. All use cases share the task to work with XML, RDF and JSON. Currently there is a strong focus on working with XML and RDF, but this may change in the future.
+This page lists use cases and technologies to implement the use cases. All use cases share the task to work with [XML](https://www.w3.org/XML/), [RDF](https://www.w3.org/RDF/) and [JSON](http://www.json.org/). Currently there is a strong focus on working with XML and RDF, but this may change in the future.
 
 ## 1.2 Structure of the page
 
@@ -60,7 +60,7 @@ XML, JSON & Linked Data Challenge:
 
 # 3. Solutions
 
-## 3.1.1 General Aspects of RDF/XML Interoperability
+## 3.1.1 General Aspects of [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) Interoperability
 
 Owner: Quentin
 
@@ -105,10 +105,10 @@ In sport applications, a sport ontology is being used, which is not a structural
 
 Equally, linked data is being mapped to the ontology.
 
-RDF to XML is not required. Instead, the results of Sparql queries are exported as Java beans or json depending on the application and development platforms.
+RDF to XML is not required. Instead, the results of [SPARQL](https://www.w3.org/TR/sparql11-query/) queries are exported as Java beans or json depending on the application and development platforms.
    
 
-### 3.2.2 Preparing RDF/XML for Conversion with XSLT
+### 3.2.2 Preparing RDF/XML for Conversion with [XSLT](https://www.w3.org/TR/xslt-30/)
 
 Owner: Martynas
 
@@ -194,11 +194,10 @@ XML to RDF:
 * Krextor: https://github.com/EIS-Bonn/krextor Paper: http://ceur-ws.org/Vol-449/ShortPaper2.pdf
 
 RDF to XML:
-* an approach could be to use SPARQL and XML templates
+* an approach could be to use [SPARQL](https://www.w3.org/TR/sparql11-query/) and XML templates (STTL: https://hal.inria.fr/hal-01150623/document)
 
 Round trip:
-* XSParql specification:  it combines XQuery and SPARQL - https://hal.inria.fr/hal-01150623/document
-* XSPARQL (http://xsparql.deri.org/) does a similar job but it's IMHO more suited for queries over XML or RDF or both at the same time, rather than transforming whole RDF graphs or whole XML documents.
+* XSPARQL (http://xsparql.deri.org/, https://www.w3.org/Submission/xsparql-language-specification/) combines [XQuery](https://www.w3.org/XML/Query/) and [SPARQL](https://www.w3.org/TR/sparql11-query/).  It is specifically suited for queries over XML or RDF or both at the same time, rather than transforming whole RDF graphs or whole XML documents.
 
 Other ideas:
 * Maestro edition of TopBraid Composer
