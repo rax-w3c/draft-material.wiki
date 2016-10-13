@@ -90,11 +90,11 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0014.html
 
 Solutions can be classified with regards to input and output.
 
-* Going from RDF > XML
-* Going from XML > RDF
-* Doing round tripping
-* Embedding RDF in XML (already feasible with technologies like RDFa or JSON-LD)
-* Embedding XML in RDF
+1. Going from RDF > XML (sometimes called “lowering”)
+1. Going from XML > RDF (sometimes called “lifting”)
+1. Doing round tripping (i.e. both (1) and (2))
+1. Embedding RDF in XML (already feasible with technologies like [RDFa](https://www.w3.org/TR/rdfa-syntax/) or [JSON-LD](http://json-ld.org/))
+1. Embedding XML in RDF (e.g. [rdf:XMLLiteral](https://www.w3.org/TR/rdf11-concepts/#section-XMLLiteral); works well when the RDF is serialized in XML, e.g., using RDF/XML)
 
 ## 3.2 Best Practices
 
