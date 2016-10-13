@@ -66,6 +66,14 @@ What: [GATE Embedded](https://gate.ac.uk/family/embedded.html) pipeline annotate
 
 XML, JSON & Linked Data Challenge: The structure of the GATE XML output (empty element nodes used to select ranges of text and link them to structured annotations) is hard to process using declarative XPath-based approaches.
 
+## 2.8 AutomationML industry automation models integration
+
+Owner: Christoph
+
+What: integrating multiple views on industry automation settings modelled using [AutomationML](https://www.automationml.org/), by converting from AutomationML to RDF, and further from RDF to a deductive database, where conflict resolution rules are applied ([paper](https://www.researchgate.net/publication/305406366_Alligator_A_Deductive_Approach_for_the_Integration_of_Industry_40_Standards)).
+
+XML, JSON & Linked Data Challenge: One challenge so far is that in AutomationML certain elements and attributes can occur in many different contexts (i.e. parent elements).
+
 # 3. Solutions
 
 ## 3.1.1 General Aspects of [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) Interoperability
