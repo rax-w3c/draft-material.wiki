@@ -201,6 +201,9 @@ What: See https://lists.w3.org/Archives/Public/public-rax/2016Jul/0018.html
 
 Example:
 
+### 3.4.6 STTL for RDF to XML
+
+STTL ([paper](https://hal.inria.fr/hal-01150623/document), [specification](https://ns.inria.fr/sparql-template/)) is an approach that combines [SPARQL](https://www.w3.org/TR/sparql11-query/) and XML templates.  It is implemented in the [Corese](http://wimmics.inria.fr/corese) library.
 
 Old Material (Please do not edit): Collection of known solutions & ideas
 =========
@@ -210,9 +213,6 @@ If you want to use material from below please integrate it where it fits in the 
 XML to RDF:
 * Paper: http://archive.xmlprague.cz/2016/files/xmlprague-2016-proceedings.pdf#page=133
 * Krextor: https://github.com/EIS-Bonn/krextor Paper: http://ceur-ws.org/Vol-449/ShortPaper2.pdf
-
-RDF to XML:
-* an approach could be to use [SPARQL](https://www.w3.org/TR/sparql11-query/) and XML templates (STTL: https://hal.inria.fr/hal-01150623/document)
 
 Other ideas:
 * Maestro edition of TopBraid Composer
