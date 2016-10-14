@@ -62,7 +62,7 @@ XML, JSON & Linked Data Challenge:
 
 Owner: Christoph
 
-What: [GATE Embedded](https://gate.ac.uk/family/embedded.html) pipeline annotates raw job posting texts, resulting in XML, from which RDF is to be extracted.
+What: [GATE Embedded](https://gate.ac.uk/family/embedded.html) pipeline annotates raw job posting texts, resulting in XML, from which RDF is to be extracted.  Implemented using Krextor.
 
 XML, JSON & Linked Data Challenge: The structure of the GATE XML output (empty element nodes used to select ranges of text and link them to structured annotations) is hard to process using declarative XPath-based approaches.
 
@@ -70,7 +70,7 @@ XML, JSON & Linked Data Challenge: The structure of the GATE XML output (empty e
 
 Owner: Christoph
 
-What: integrating multiple views on industry automation settings modelled using [AutomationML](https://www.automationml.org/), by converting from AutomationML to RDF, and further from RDF to a deductive database, where conflict resolution rules are applied ([paper](https://www.researchgate.net/publication/305406366_Alligator_A_Deductive_Approach_for_the_Integration_of_Industry_40_Standards)).
+What: integrating multiple views on industry automation settings modelled using [AutomationML](https://www.automationml.org/), by converting from AutomationML to RDF, and further from RDF to a deductive database, where conflict resolution rules are applied ([paper](https://www.researchgate.net/publication/305406366_Alligator_A_Deductive_Approach_for_the_Integration_of_Industry_40_Standards)).  Implemented using Krextor.
 
 XML, JSON & Linked Data Challenge: One challenge so far is that in AutomationML certain elements and attributes can occur in many different contexts (i.e. parent elements).
 
