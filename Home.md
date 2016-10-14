@@ -149,13 +149,23 @@ See the paper for details. The approaches do not need an extension of the RDF or
 
 ## 3.3 Existing Tools
 
-### 3.3.1 XML > RDF Conversion Tooling: Krextor
+### 3.3.1 XML > RDF Conversion Tooling: Krextor (XSLT-based)
 
 Owner: Christoph
 
-What: 
+What: Krextor ([homepage](https://github.com/EIS-Bonn/krextor), [old but still helpful paper](http://ceur-ws.org/Vol-449/ShortPaper2.pdf)) is a library of high-level XSLT templates and functions for XML→RDF conversion.  Krextor enables the specification of mappings from XML-based formats to RDF at levels ranging from a declarative “schema to ontology” mapping (for many practical situations) and low-level XSLT (for full power).  Krextor is not schema-aware; the mapping author is expected to know the schema of the XML input and the ontology of the RDF output and has to write the mapping manually.
 
-Example: 
+Advantages over from-scratch one-off XSLT implementations include:
+* Krextor employs a high-level abstraction of RDF.  Instead of just generating RDF/XML output (which is what most from-scratch one-off XSLTs for XML→RDF do), its basic actions are creating resources and adding properties to them.  The rules for generating URIs are specified independently from the rules for mapping XML elements/attributes to RDF vocabulary terms.
+* Templates for many common tasks (e.g. generating URIs from ID/name attributes) are part of Krextor's library.
+* convenient Java and command line interfaces
+
+Krextor's most serious shortcomings are:
+* It is hard to specify your own XML→RDF extraction rules without a strong XSLT background.  This is because when things go wrong you will receive low-level error messages from the XSLT processor.
+* Krextor is not optimized for performance (but for expressiveness of mappings and ease of implementing new mappings).
+* Krextor has only been tested with the [Saxon](http://saxonica.com/) XSLT processor, as Krextor's main developer (Christoph) is not aware of any other free processor for XSLT ≥ 2.0.  Also, as the current free version of Saxon does not support full XSLT 3.0, Krextor is still limited to XSLT 2.0.
+
+Example: see https://github.com/EIS-Bonn/krextor/wiki/Documentation
 
 ## 3.4 Extensions of the RDF and / or XML Technology Stack
 
@@ -212,7 +222,6 @@ If you want to use material from below please integrate it where it fits in the 
 
 XML to RDF:
 * Paper: http://archive.xmlprague.cz/2016/files/xmlprague-2016-proceedings.pdf#page=133
-* Krextor: https://github.com/EIS-Bonn/krextor Paper: http://ceur-ws.org/Vol-449/ShortPaper2.pdf
 
 Other ideas:
 * Maestro edition of TopBraid Composer
